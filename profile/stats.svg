@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">yuzhou&#39;s GitHub Stats, Rank: B+</title>
-        <desc id="descId">Total Stars Earned: 84, Total Commits  (last year) : 199, Total PRs: 313, Total Issues: 3, Contributed to (last year): 117</desc>
+        <desc id="descId">Total Stars Earned: 84, Total Commits  (last year) : 199, Total PRs: 312, Total Issues: 3, Contributed to (last year): 116</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 106.89284403152105;
+        stroke-dashoffset: 106.90428865027167;
       }
     }
   
@@ -199,7 +199,7 @@
         x="224.01"
         y="12.5"
         data-testid="prs"
-      >313</text>
+      >312</text>
     </g>
   </g><g transform="translate(0, 75)">
     <g class="stagger" style="animation-delay: 900ms" transform="translate(25, 0)">
@@ -229,7 +229,7 @@
         x="224.01"
         y="12.5"
         data-testid="contribs"
-      >117</text>
+      >116</text>
     </g>
   </g>
     </svg>
