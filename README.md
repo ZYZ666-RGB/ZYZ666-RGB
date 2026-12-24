@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=5">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=5">
-    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=5" width="840">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=6">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=6">
+    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=6" width="840">
   </picture>
 </p>
 

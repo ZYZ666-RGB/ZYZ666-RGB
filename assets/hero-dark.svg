@@ -132,9 +132,9 @@
         99%,100%{ opacity: 0; -webkit-clip-path: inset(0 100% 0 0); clip-path: inset(0 100% 0 0); }
       }
 
-      .beam1 { stroke-dasharray: 165 835; animation: borderBeam1 6.8s linear infinite; }
-      .beam2 { stroke-dasharray: 115 885; animation: borderBeam2 6.8s linear infinite; }
-      .sheen { animation: cardSheen 8.5s ease-in-out infinite; }
+      .beam1 { stroke-dasharray: 165 835; animation: borderBeam1 18s linear infinite; }
+      .beam2 { stroke-dasharray: 115 885; animation: borderBeam2 18s linear infinite; }
+      .sheen { animation: cardSheen 11s ease-in-out infinite; }
       .met1  { animation: meteorRun 7.2s ease-out 0.4s infinite; }
 
       .sd1 { animation: snowDrift 8.2s linear 0.0s infinite; }
