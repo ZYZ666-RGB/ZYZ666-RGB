@@ -1,4 +1,10 @@
-<h1 align="center">Hey, welcome to my corner.</h1>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=1">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=1">
+    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=1" width="840">
+  </picture>
+</p>
 
 <p align="center">
   <picture>
