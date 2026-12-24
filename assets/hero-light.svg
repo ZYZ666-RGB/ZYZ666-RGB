@@ -4,7 +4,7 @@
       <rect x="0.5" y="0.5" width="839" height="307" rx="18" ry="18" />
     </clipPath>
     <clipPath id="pillClip">
-      <rect x="706" y="254" width="106" height="30" rx="15" />
+      <rect x="728" y="254" width="84" height="30" rx="15" />
     </clipPath>
     <linearGradient id="bottomFade" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#0d1117" stop-opacity="0.02" />
@@ -124,16 +124,16 @@
 
     <!-- Frosted Glass Tag Pill -->
     <g filter="url(#pillShadow)">
-      <rect x="706" y="254" width="106" height="30" rx="15" fill="url(#pillFillGrad)" stroke="url(#pillBorderGrad)" stroke-width="1.2" />
-      <path d="M721 255.2 H797" stroke="#ffffff" stroke-opacity="0.90" stroke-width="1" stroke-linecap="round" />
+      <rect x="728" y="254" width="84" height="30" rx="15" fill="url(#pillFillGrad)" stroke="url(#pillBorderGrad)" stroke-width="1.2" />
+      <path d="M743 255.2 H797" stroke="#ffffff" stroke-opacity="0.90" stroke-width="1" stroke-linecap="round" />
     </g>
     <g clip-path="url(#pillClip)">
-      <rect class="shine" x="690" y="244" width="30" height="50" transform="skewX(-22)" fill="url(#shimmerGrad)" />
+      <rect class="shine" x="712" y="244" width="30" height="50" transform="skewX(-22)" fill="url(#shimmerGrad)" />
     </g>
-    <g transform="translate(726, 269)">
+    <g transform="translate(747, 269)">
       <path class="star2" d="M0 -4.8 l1.2 3.6 L4.8 0 l-3.6 1.2 L0 4.8 l-1.2 -3.6 L-4.8 0 l3.6 -1.2 Z" fill="#0284c7" />
     </g>
-    <text x="767" y="273.5" text-anchor="middle" fill="#0369a1" font-family="'JetBrains Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, Monaco, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="0.5">Rudeus</text>
+    <text x="779" y="273.5" text-anchor="middle" fill="#0369a1" font-family="'JetBrains Mono', 'Cascadia Mono', 'Cascadia Code', Consolas, 'SFMono-Regular', Menlo, Monaco, 'Liberation Mono', monospace" font-size="12.5" font-weight="600" letter-spacing="0.8">ZYZ</text>
   </g>
 
   <rect x="0.75" y="0.75" width="838.5" height="306.5" rx="18" ry="18" fill="none" stroke="#dbeafe" stroke-width="1.5" />
