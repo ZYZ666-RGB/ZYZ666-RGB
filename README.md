@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=6">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=6">
-    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=6" width="840">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=7">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=7">
+    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=7" width="840" height="308">
   </picture>
 </p>
 
@@ -23,20 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/badges/java.svg" alt="Java">
-  <img src="./assets/badges/spring-boot.svg" alt="Spring Boot">
-  <img src="./assets/badges/go.svg" alt="Go">
-  <img src="./assets/badges/python.svg" alt="Python">
-  <img src="./assets/badges/mcp.svg" alt="MCP">
-</p>
-
-<p align="center">
-  <img src="./assets/badges/mysql.svg" alt="MySQL">
-  <img src="./assets/badges/redis.svg" alt="Redis">
-  <img src="./assets/badges/milvus.svg" alt="Milvus">
-  <img src="./assets/badges/neo4j.svg" alt="Neo4j">
-  <img src="./assets/badges/docker.svg" alt="Docker">
-  <img src="./assets/badges/git.svg" alt="Git">
+  <img src="./assets/badges/tech-stack.svg" width="463" height="52" alt="Tech Stack: Java, Spring Boot, Go, Python, MCP, MySQL, Redis, Milvus, Neo4j, Docker, Git">
 </p>
 
 <p align="center">
@@ -81,7 +68,8 @@ I like practical work on agents, MCP, and the libraries around them: reproduce t
 
 <a href="https://ghfind.com/u/ZYZ666-RGB?ref=badge">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://ghfind.com/api/card/mini/ZYZ666-RGB?theme=dark&amp;lang=en&amp;v=20261017">
-    <img src="https://ghfind.com/api/card/mini/ZYZ666-RGB?theme=light&amp;lang=en&amp;v=20261017" alt="ZYZ666-RGB's ghfind score card" width="500">
+    <source media="(prefers-color-scheme: dark)" srcset="./profile/ghfind-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="./profile/ghfind-light.svg">
+    <img src="./profile/ghfind-light.svg" alt="ZYZ666-RGB's ghfind score card" width="500">
   </picture>
 </a>
