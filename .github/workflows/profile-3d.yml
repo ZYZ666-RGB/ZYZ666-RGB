@@ -55,3 +55,4 @@ jobs:
           fi
           git commit -m "chore: refresh 3d contribution calendar"
           git push
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/profile-3d-contrib/profile-night-green.svg" || true

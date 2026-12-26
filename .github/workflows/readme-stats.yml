@@ -109,3 +109,6 @@ jobs:
           fi
           git commit -m "chore: refresh GitHub stats cards [skip ci]"
           git push
+          for f in stats.svg top-langs.svg ghfind-dark.svg ghfind-light.svg; do
+            curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/profile/$f" || true
+          done

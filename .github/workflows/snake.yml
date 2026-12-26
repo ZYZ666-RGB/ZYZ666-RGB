@@ -43,3 +43,5 @@ jobs:
           fi
           git commit -m "chore: refresh contribution snake"
           git push
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/github-contribution-grid-snake.svg" || true
+          curl -fsSL "https://purge.jsdelivr.net/gh/${{ github.repository }}@main/dist/github-contribution-grid-snake-dark.svg" || true

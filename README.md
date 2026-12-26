@@ -1,34 +1,34 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg?v=7">
-    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg?v=7">
-    <img alt="hi, i'm yuzhou" src="./assets/hero-dark.svg?v=7" width="840" height="308">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/hero-dark.svg?v=7">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/hero-light.svg?v=7">
+    <img alt="hi, i'm yuzhou" src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/hero-dark.svg?v=7" width="840" height="308">
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./dist/github-contribution-grid-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./dist/github-contribution-grid-snake.svg">
-    <img alt="Animated snake crossing yuzhou's GitHub contribution graph" src="./dist/github-contribution-grid-snake.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/dist/github-contribution-grid-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/dist/github-contribution-grid-snake.svg">
+    <img alt="Animated snake crossing yuzhou's GitHub contribution graph" src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/dist/github-contribution-grid-snake.svg">
   </picture>
 </p>
 
 <p align="center">
-  <img alt="3D calendar of yuzhou's GitHub contributions" src="./profile-3d-contrib/profile-night-green.svg?v=2" width="720">
+  <img alt="3D calendar of yuzhou's GitHub contributions" src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile-3d-contrib/profile-night-green.svg" width="720">
 </p>
 
 <p align="center">
-  <img src="./assets/typing-intro.svg" width="680" height="55" alt="Hi, I'm yuzhou. Welcome aboard. Turning curiosity into code. Building agents, one step at a time. Keep learning. Keep moving forward.">
+  <img src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/typing-intro.svg" width="680" height="55" alt="Hi, I'm yuzhou. Welcome aboard. Turning curiosity into code. Building agents, one step at a time. Keep learning. Keep moving forward.">
 </p>
 
 <p align="center">
-  <img src="./assets/badges/tech-stack.svg" width="463" height="52" alt="Tech Stack: Java, Spring Boot, Go, Python, MCP, MySQL, Redis, Milvus, Neo4j, Docker, Git">
+  <img src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/badges/tech-stack.svg" width="463" height="52" alt="Tech Stack: Java, Spring Boot, Go, Python, MCP, MySQL, Redis, Milvus, Neo4j, Docker, Git">
 </p>
 
 <p align="center">
-  <a href="mailto:1991039819@qq.com"><img src="./assets/badges/contact.svg" alt="Email"></a>
-  <a href="https://github.com/ZYZ666-RGB"><img src="./assets/badges/github.svg" alt="GitHub"></a>
+  <a href="mailto:1991039819@qq.com"><img src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/badges/contact.svg" alt="Email"></a>
+  <a href="https://github.com/ZYZ666-RGB"><img src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/assets/badges/github.svg" alt="GitHub"></a>
 </p>
 
 ### About Me
@@ -39,10 +39,10 @@
 
 <p align="center">
   <a href="https://github.com/ZYZ666-RGB">
-    <img height="180" align="center" src="./profile/stats.svg" alt="yuzhou's GitHub contribution statistics">
+    <img height="180" align="center" src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile/stats.svg" alt="yuzhou's GitHub contribution statistics">
   </a>
   <a href="https://github.com/ZYZ666-RGB?tab=repositories">
-    <img height="180" align="center" src="./profile/top-langs.svg" alt="Most used languages across yuzhou's public repositories">
+    <img height="180" align="center" src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile/top-langs.svg" alt="Most used languages across yuzhou's public repositories">
   </a>
 </p>
 
@@ -68,8 +68,8 @@ I like practical work on agents, MCP, and the libraries around them: reproduce t
 
 <a href="https://ghfind.com/u/ZYZ666-RGB?ref=badge">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./profile/ghfind-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="./profile/ghfind-light.svg">
-    <img src="./profile/ghfind-light.svg" alt="ZYZ666-RGB's ghfind score card" width="500">
+    <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile/ghfind-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile/ghfind-light.svg">
+    <img src="https://cdn.jsdelivr.net/gh/ZYZ666-RGB/ZYZ666-RGB@main/profile/ghfind-light.svg" alt="ZYZ666-RGB's ghfind score card" width="500">
   </picture>
 </a>
