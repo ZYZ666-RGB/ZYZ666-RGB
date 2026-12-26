@@ -29,7 +29,7 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
-      - name: Compress 3D contribution SVG losslessly
+      - name: Compress 3D contribution SVG losslessly (CSP-safe)
         run: |
           python3 - << 'PY'
           import re
@@ -37,24 +37,11 @@ jobs:
 
           p = Path("profile-3d-contrib/profile-night-green.svg")
           raw = p.read_text(encoding="utf-8")
-          zero = (
-              '<rect stroke="none" x="0" y="0" width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-0"></rect>'
-              '<rect stroke="none" x="0" y="0" width="18" height="2.6" transform="skewY(30) scale(1 1.15)" class="cont-left-0"></rect>'
-              '<rect stroke="none" x="0" y="0" width="18" height="2.6" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-0"></rect>'
-          )
-          zero_clean = (
-              '<rect width="18" height="18" transform="skewY(-30) skewX(40.89) scale(1 1.15)" class="cont-top-0"/>'
-              '<rect width="18" height="2.6" transform="skewY(30) scale(1 1.15)" class="cont-left-0"/>'
-              '<rect width="18" height="2.6" transform="translate(18 10.39) skewY(-30) scale(1 1.15)" class="cont-right-0"/>'
-          )
-          opt = raw
-          if zero in opt:
-              opt = opt.replace("</style>", 'rect{stroke:none}</style><defs><g id="c0">' + zero_clean + "</g></defs>", 1)
-              opt = re.sub(r'<g transform="translate\(([0-9.\-]+) ([0-9.\-]+)\)">' + re.escape(zero) + r"</g>", r'<use href="#c0" x="\1" y="\2"/>', opt)
+          opt = raw.replace("</style>", "rect{stroke:none}</style>", 1)
           opt = opt.replace(' stroke="none"', "").replace(' x="0" y="0"', "")
           opt = re.sub(r"(<rect\b[^>]*?)></rect>", r"\1/>", opt)
           p.write_text(opt, encoding="utf-8")
-          print(f"compressed 3D SVG: {len(raw)} -> {len(opt)} bytes")
+          print(f"compressed 3D SVG (CSP-safe): {len(raw)} -> {len(opt)} bytes")
           PY
 
       - name: push 3d contribution calendar
